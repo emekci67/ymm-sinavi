@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/ymm-sinavi/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Yeminli Mali Müşavirlik (YMM) Sınavı hazırlık: konu anlatımı, çıkmış sorular, soru bankası ve güncel mevzuat. iPhone'da Safari → Paylaş → Ana Ekrana Ekle.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="YMM Sınavı">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#0B1026">
+  <style>html, body { background: #0B1026; }</style>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>YMM Sınavı Hazırlık</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script>
+    // Çevrimdışı çalışma: flutter_service_worker.js derleme sonrası araclar/web_sw.py ile yeniden yazılır.
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('flutter_service_worker.js?v=2784743668') /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */.catch(function (e) { console.warn('service worker kaydedilemedi', e); });
+      });
+    }
+  </script>
+  <!-- iPhone/iPad: Safari'de açıldıysa "Ana Ekrana Ekle" yönergesi (uygulama simgesi ana ekranda görünsün diye) -->
+  <div id="ios-ekle" style="display:none;position:fixed;left:10px;right:10px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:2147483647;background:#fff;color:#14213d;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.45);padding:12px 40px 12px 12px;font:15px/1.35 -apple-system,system-ui,sans-serif;">
+    <div style="display:flex;gap:12px;align-items:center;">
+      <img src="icons/apple-touch-icon.png" alt="" width="52" height="52" style="border-radius:12px;flex:none;">
+      <div><b>Uygulamayı ana ekrana ekleyin</b><br>Alttaki <b>Paylaş</b> düğmesine
+        <svg width="16" height="18" viewBox="0 0 16 20" style="vertical-align:-3px"><path d="M8 1v12M4 5l4-4 4 4M3 8H1v11h14V8h-2" fill="none" stroke="#007aff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        dokunun, sonra <b>“Ana Ekrana Ekle”</b>yi seçin.</div>
+    </div>
+    <button id="ios-ekle-kapat" aria-label="Kapat" style="position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;color:#667;padding:4px 8px;">×</button>
+  </div>
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var ekli = window.navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
+      if (!ios || ekli) return;
+      try { if (localStorage.getItem('ios_ekle_kapatildi')) return; } catch (e) {}
+      var k = document.getElementById('ios-ekle');
+      k.style.display = 'block';
+      document.getElementById('ios-ekle-kapat').onclick = function () {
+        k.style.display = 'none';
+        try { localStorage.setItem('ios_ekle_kapatildi', '1'); } catch (e) {}
+      };
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
