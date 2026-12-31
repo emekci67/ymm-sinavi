@@ -38610,7 +38610,7 @@ p=4
 m=$.bkf()
 l=i
 s=7
-return A.l(m.$2(n,B.ca.cS(A.bfW(A.O(["uygulama","ymm-hazirlik","bicim",1,"surum","1.1.12","tarih",(l==null?new A.aZ(Date.now(),0,!1):l).aMV(),"kayitlar",A.a4r()],t.N,t.K),null," "))),$async$b4e)
+return A.l(m.$2(n,B.ca.cS(A.bfW(A.O(["uygulama","ymm-hazirlik","bicim",1,"surum","1.1.13","tarih",(l==null?new A.aZ(Date.now(),0,!1):l).aMV(),"kayitlar",A.a4r()],t.N,t.K),null," "))),$async$b4e)
 case 7:if(!c){s=1
 break}A.xl(j,"Yedek indiriliyor: "+A.n(n),null)
 p=2
@@ -122165,7 +122165,7 @@ i=i.c
 i=i==null?"s\xfcresiz":"son g\xfcn "+A.agg(i)
 B.b.M(n,A.a([A.bN(A.ay(A.a([B.a_f,B.bx,A.b7(A.y("Lisans sahibi: "+p+" \xb7 "+i,k,k,k,k,k,B.ct,k,k,k),1)],m),B.o,B.h,B.i,0,k),k,k,B.ad,k,24),B.b4],m))}n.push(A.bN(A.ay(A.a([B.a_4,B.bx,A.b7(A.y("Y\xf6netici paneli \xb7 cihaz kodu "+A.arP($.qU),k,k,k,k,k,B.ct,k,k,k),1)],m),B.o,B.h,B.i,0,k),k,new A.aIM(a),B.ad,k,24))
 n.push(B.b4)
-n.push(A.bN(A.ap(A.a([A.y("Hakk\u0131nda",k,k,k,k,k,q,k,k,k),B.bj,A.y("Konu anlat\u0131m\u0131 ve \xe7al\u0131\u015fma notlar\u0131 resmi kaynaklar (Resm\xee Gazete, mevzuat.gov.tr, G\u0130B, KGK, SPK) esas al\u0131narak haz\u0131rlanm\u0131\u015ft\u0131r. \xc7\u0131km\u0131\u015f sorular ve komisyon cevaplar\u0131 T\xdcRMOB taraf\u0131ndan yay\u0131mlanan s\u0131nav belgelerinden derlenmi\u015ftir; taranm\u0131\u015f sayfalardan okunan metinlerde yaz\u0131m hatas\u0131 olabilir. Resmi metin ile uygulama i\xe7eri\u011fi aras\u0131nda fark olmas\u0131 h\xe2linde resmi metin esas al\u0131n\u0131r.\n\nUygulama s\xfcr\xfcm\xfc: 1.1.12\nKaynak durumu: "+$.b5Y.W()+"\n\n3B simgeler: Microsoft Fluent Emoji (MIT lisans\u0131). Sesli okuma cihaz\u0131n kendi T\xfcrk\xe7e sesini kullan\u0131r.",k,k,k,k,k,k,k,k,k)],m),B.u,B.h,B.i),k,k,B.ad,k,24))
+n.push(A.bN(A.ap(A.a([A.y("Hakk\u0131nda",k,k,k,k,k,q,k,k,k),B.bj,A.y("Konu anlat\u0131m\u0131 ve \xe7al\u0131\u015fma notlar\u0131 resmi kaynaklar (Resm\xee Gazete, mevzuat.gov.tr, G\u0130B, KGK, SPK) esas al\u0131narak haz\u0131rlanm\u0131\u015ft\u0131r. \xc7\u0131km\u0131\u015f sorular ve komisyon cevaplar\u0131 T\xdcRMOB taraf\u0131ndan yay\u0131mlanan s\u0131nav belgelerinden derlenmi\u015ftir; taranm\u0131\u015f sayfalardan okunan metinlerde yaz\u0131m hatas\u0131 olabilir. Resmi metin ile uygulama i\xe7eri\u011fi aras\u0131nda fark olmas\u0131 h\xe2linde resmi metin esas al\u0131n\u0131r.\n\nUygulama s\xfcr\xfcm\xfc: 1.1.13\nKaynak durumu: "+$.b5Y.W()+"\n\n3B simgeler: Microsoft Fluent Emoji (MIT lisans\u0131). Sesli okuma cihaz\u0131n kendi T\xfcrk\xe7e sesini kullan\u0131r.",k,k,k,k,k,k,k,k,k)],m),B.u,B.h,B.i),k,k,B.ad,k,24))
 return new A.rD(A.d0(n,k,B.uR,k,B.H,!1),k)}}
 A.aID.prototype={
 $1(a){return this.abq(a)},
