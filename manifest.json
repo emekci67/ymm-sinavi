@@ -6,7 +6,7 @@
     "background_color": "#0B1020",
     "theme_color": "#14204F",
     "description": "Yeminli Mali Müşavirlik Sınavı hazırlık uygulaması",
-    "orientation": "portrait-primary",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
