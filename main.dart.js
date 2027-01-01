@@ -39924,7 +39924,7 @@ p=4
 m=$.bnp()
 l=i
 s=7
-return A.k(m.$2(n,B.cb.cW(A.biZ(A.z(["uygulama","ymm-hazirlik","bicim",1,"surum","1.1.29","tarih",(l==null?new A.ak(Date.now(),0,!1):l).aOh(),"kayitlar",A.Lt()],t.N,t.K),null," "))),$async$b79)
+return A.k(m.$2(n,B.cb.cW(A.biZ(A.z(["uygulama","ymm-hazirlik","bicim",1,"surum","1.1.30","tarih",(l==null?new A.ak(Date.now(),0,!1):l).aOh(),"kayitlar",A.Lt()],t.N,t.K),null," "))),$async$b79)
 case 7:if(!c){s=1
 break}A.xF(j,"Yedek indiriliyor: "+A.o(n),null)
 p=2
@@ -124818,7 +124818,7 @@ j=j.c
 j=j==null?"s\xfcresiz":"son g\xfcn "+A.ahd(j)
 B.b.I(o,A.a([A.bS(A.aD(A.a([B.a05,B.bx,A.bd(A.B("Lisans sahibi: "+p+" \xb7 "+j,l,l,l,l,l,B.ci,l,l,l),1)],n),B.o,B.h,B.i,0,l),l,l,B.ad,l,24),B.aY],n))}o.push(A.bS(A.aD(A.a([B.a_W,B.bx,A.bd(A.B("Y\xf6netici paneli \xb7 cihaz kodu "+A.asY($.rb),l,l,l,l,l,B.ci,l,l,l),1)],n),B.o,B.h,B.i,0,l),l,new A.aKr(a),B.ad,l,24))
 o.push(B.aY)
-o.push(A.bS(A.aq(A.a([A.B("Hakk\u0131nda",l,l,l,l,l,q,l,l,l),B.bn,A.B("Konu anlat\u0131m\u0131 ve \xe7al\u0131\u015fma notlar\u0131 resmi kaynaklar (Resm\xee Gazete, mevzuat.gov.tr, G\u0130B, KGK, SPK) esas al\u0131narak haz\u0131rlanm\u0131\u015ft\u0131r. \xc7\u0131km\u0131\u015f sorular ve komisyon cevaplar\u0131 T\xdcRMOB taraf\u0131ndan yay\u0131mlanan s\u0131nav belgelerinden derlenmi\u015ftir; taranm\u0131\u015f sayfalardan okunan metinlerde yaz\u0131m hatas\u0131 olabilir. Resmi metin ile uygulama i\xe7eri\u011fi aras\u0131nda fark olmas\u0131 h\xe2linde resmi metin esas al\u0131n\u0131r.\n\nUygulama s\xfcr\xfcm\xfc: 1.1.29\nKaynak durumu: "+$.b8T.U()+"\n\n3B simgeler: Microsoft Fluent Emoji (MIT lisans\u0131). Sesli okuma cihaz\u0131n kendi T\xfcrk\xe7e sesini kullan\u0131r.",l,l,l,l,l,l,l,l,l)],n),B.v,B.h,B.i),l,l,B.ad,l,24))
+o.push(A.bS(A.aq(A.a([A.B("Hakk\u0131nda",l,l,l,l,l,q,l,l,l),B.bn,A.B("Konu anlat\u0131m\u0131 ve \xe7al\u0131\u015fma notlar\u0131 resmi kaynaklar (Resm\xee Gazete, mevzuat.gov.tr, G\u0130B, KGK, SPK) esas al\u0131narak haz\u0131rlanm\u0131\u015ft\u0131r. \xc7\u0131km\u0131\u015f sorular ve komisyon cevaplar\u0131 T\xdcRMOB taraf\u0131ndan yay\u0131mlanan s\u0131nav belgelerinden derlenmi\u015ftir; taranm\u0131\u015f sayfalardan okunan metinlerde yaz\u0131m hatas\u0131 olabilir. Resmi metin ile uygulama i\xe7eri\u011fi aras\u0131nda fark olmas\u0131 h\xe2linde resmi metin esas al\u0131n\u0131r.\n\nUygulama s\xfcr\xfcm\xfc: 1.1.30\nKaynak durumu: "+$.b8T.U()+"\n\n3B simgeler: Microsoft Fluent Emoji (MIT lisans\u0131). Sesli okuma cihaz\u0131n kendi T\xfcrk\xe7e sesini kullan\u0131r.",l,l,l,l,l,l,l,l,l)],n),B.v,B.h,B.i),l,l,B.ad,l,24))
 return new A.rX(A.cO(o,l,B.vj,l,B.J,!1),l)}}
 A.aKi.prototype={
 $1(a){return this.ac9(a)},
@@ -131741,8 +131741,8 @@ return m.length===0?"yaln\u0131z ayarlar":B.b.bg(m,", ")}}
 A.aHE.prototype={
 $2(a,b){var s=this.a
 return typeof s=="number"&&s===B.e.dc(s)&&s>=a&&s<=b?B.e.ei(s):null},
-$0(){return this.$2(0,0)},
-$1(a){return this.$2(a,0)},
+$0(){return this.$2(0,9007199254740991)},
+$1(a){return this.$2(a,9007199254740991)},
 $S:894}
 A.aHC.prototype={
 $2(a,b){var s=this.a
